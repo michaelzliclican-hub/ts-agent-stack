@@ -16,7 +16,7 @@
     "typecheck": "pnpm -r typecheck",
     "test": "pnpm --filter @ts-agent-stack/evals test",
     "eval": "pnpm --filter @ts-agent-stack/evals eval",
-    "build:vercel-api": "esbuild apps/api/src/vercel.ts --bundle --platform=node --format=esm --target=node22 --outfile=api/index.mjs --external:better-sqlite3 --banner:js=\"import { createRequire as __cr } from 'node:module'; const require = __cr(import.meta.url);\""
+    "build:vercel-api": "esbuild apps/api/src/vercel.ts --bundle --platform=node --format=esm --target=node22 --outfile=api/_bundle.mjs --external:better-sqlite3 --banner:js=\"import { createRequire as __cr } from 'node:module'; const require = __cr(import.meta.url);\""
   },
   "dependencies": {
     "better-sqlite3": "^13.2.0"
