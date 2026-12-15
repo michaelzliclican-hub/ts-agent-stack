@@ -1,0 +1,26 @@
+{
+  "name": "@ts-agent-stack/evals",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "test": "vitest run",
+    "test:watch": "vitest",
+    "eval": "tsx src/run-evals.ts",
+    "build": "tsc --noEmit",
+    "typecheck": "tsc --noEmit"
+  },
+  "dependencies": {
+    "@modelcontextprotocol/sdk": "^1.32.2",
+    "@ts-agent-stack/api": "workspace:*",
+    "@ts-agent-stack/core": "workspace:*",
+    "@ts-agent-stack/mcp-server": "workspace:*",
+    "@ts-agent-stack/observability": "workspace:*",
+    "ai": "^7.1.5",
+    "zod": "^4.6.7"
+  },
+  "devDependencies": {
+    "@types/node": "^22.15.0",
+    "vitest": "^5.1.2"
+  }
+}

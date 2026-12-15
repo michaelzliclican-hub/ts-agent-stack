@@ -1,0 +1,11 @@
+packages:
+  - "packages/*"
+  - "apps/*"
+
+minimumReleaseAgeExclude:
+  - "@hono/node-server@2.1.12"
+  - hono@5.0.3
+
+allowBuilds:
+  better-sqlite3: true
+  esbuild: true

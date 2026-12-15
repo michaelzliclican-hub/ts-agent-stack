@@ -1,0 +1,25 @@
+{
+  "name": "ts-agent-stack",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "description": "Production-ready TypeScript Agent Stack starter kit covering Agent Frameworks & Protocols (AI SDK 7, MCP, A2A, AG-UI), Zod 4 Validation, Durable SQLite Runtime + HITL UX, Vitest Trajectory Tests & Evals, and OpenTelemetry Observability.",
+  "engines": {
+    "node": ">=22.0.0"
+  },
+  "scripts": {
+    "dev": "concurrently -n api,web -c cyan,green \"pnpm --filter @ts-agent-stack/api dev\" \"pnpm --filter @ts-agent-stack/web dev\"",
+    "dev:api": "pnpm --filter @ts-agent-stack/api dev",
+    "dev:web": "pnpm --filter @ts-agent-stack/web dev",
+    "mcp:stdio": "pnpm --filter @ts-agent-stack/mcp-server start",
+    "build": "pnpm -r --workspace-concurrency=1 build",
+    "typecheck": "pnpm -r typecheck",
+    "test": "pnpm --filter @ts-agent-stack/evals test",
+    "eval": "pnpm --filter @ts-agent-stack/evals eval"
+  },
+  "devDependencies": {
+    "concurrently": "^9.1.2",
+    "tsx": "^4.19.3",
+    "typescript": "^5.8.2"
+  }
+}
