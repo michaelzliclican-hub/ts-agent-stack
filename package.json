@@ -17,6 +17,12 @@
     "test": "pnpm --filter @ts-agent-stack/evals test",
     "eval": "pnpm --filter @ts-agent-stack/evals eval"
   },
+  "dependencies": {
+    "@hono/node-server": "^2.1.12",
+    "@ts-agent-stack/api": "workspace:*",
+    "@ts-agent-stack/core": "workspace:*",
+    "@ts-agent-stack/observability": "workspace:*"
+  },
   "devDependencies": {
     "concurrently": "^9.1.2",
     "tsx": "^4.19.3",
