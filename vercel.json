@@ -2,10 +2,10 @@
   "$schema": "https://openapi.vercel.sh/vercel.json",
   "framework": null,
   "installCommand": "pnpm install",
-  "buildCommand": "pnpm --filter @ts-agent-stack/evals eval && pnpm --filter @ts-agent-stack/web build",
+  "buildCommand": "pnpm --filter @ts-agent-stack/evals eval && pnpm --filter @ts-agent-stack/web build && pnpm build:vercel-api",
   "outputDirectory": "apps/web/dist",
   "functions": {
-    "api/index.ts": {
+    "api/index.mjs": {
       "maxDuration": 30,
       "includeFiles": "data/eval-report.json"
     }

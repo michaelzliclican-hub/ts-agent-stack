@@ -8,4 +8,5 @@ data/
 .env.local
 coverage/
 eval-report.json
+api/index.mjs
 .DS_Store

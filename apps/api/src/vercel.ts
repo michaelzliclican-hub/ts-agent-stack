@@ -2,7 +2,7 @@ import path from 'node:path';
 import { getRequestListener } from '@hono/node-server';
 import { AgentDatabase } from '@ts-agent-stack/core';
 import { initObservability } from '@ts-agent-stack/observability';
-import { createApiApp } from '@ts-agent-stack/api';
+import { createApiApp } from './app.js';
 
 const dbPath =
   process.env.DATABASE_PATH ??

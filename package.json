@@ -15,16 +15,15 @@
     "build": "pnpm -r --workspace-concurrency=1 build",
     "typecheck": "pnpm -r typecheck",
     "test": "pnpm --filter @ts-agent-stack/evals test",
-    "eval": "pnpm --filter @ts-agent-stack/evals eval"
+    "eval": "pnpm --filter @ts-agent-stack/evals eval",
+    "build:vercel-api": "esbuild apps/api/src/vercel.ts --bundle --platform=node --format=esm --target=node22 --outfile=api/index.mjs --external:better-sqlite3 --banner:js=\"import { createRequire as __cr } from 'node:module'; const require = __cr(import.meta.url);\""
   },
   "dependencies": {
-    "@hono/node-server": "^2.1.12",
-    "@ts-agent-stack/api": "workspace:*",
-    "@ts-agent-stack/core": "workspace:*",
-    "@ts-agent-stack/observability": "workspace:*"
+    "better-sqlite3": "^13.2.0"
   },
   "devDependencies": {
     "concurrently": "^9.1.2",
+    "esbuild": "^0.25.0",
     "tsx": "^4.19.3",
     "typescript": "^5.8.2"
   }
